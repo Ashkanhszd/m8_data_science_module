@@ -18,6 +18,7 @@ Repositorio docente del **Módulo 8** del *Máster en Hidrogeología y Modelaci�
 | Sesiones | Contenido | Notebook | Soluciones |
 |---|---|---|---|
 | M8_8.19–21 | Programación científica · entornos y reproducibilidad · Git · fundamentos de Python | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.19_21_ashkan_python_basics/M8_8.19_21_Programacion_cientifica_y_Python.ipynb) | tras la clase |
+| M8_8.22–24 | NumPy · pandas · Matplotlib · caso integrador: ensayo de bombeo (Cooper–Jacob) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.22_24_ashkan_numpy_pandas_matplotlib/M8_8.22_24_NumPy_pandas_Matplotlib.ipynb) | tras la clase |
 
 Las sesiones siguientes y las soluciones se publican a medida que avanza el curso.
 
@@ -56,6 +57,7 @@ m8_data_science_module/
 │   ├── database/                      base de datos SQLite
 │   └── output/                        resultados generados por los notebooks
 ├── M8_8.19_21_ashkan_python_basics/
+├── M8_8.22_24_ashkan_numpy_pandas_matplotlib/
 └── soluciones/                        (se irán añadiendo tras cada clase)
 ```
 
