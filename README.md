@@ -18,9 +18,8 @@ Repositorio docente del **Módulo 8** del *Máster en Hidrogeología y Modelaci�
 | Sesiones | Contenido | Notebook | Soluciones |
 |---|---|---|---|
 | M8_8.19–21 | Programación científica · entornos y reproducibilidad · Git · fundamentos de Python | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.19_21_ashkan_python_basics/M8_8.19_21_Programacion_cientifica_y_Python.ipynb) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/soluciones/M8_8.19_21_soluciones.ipynb) |
-| M8_8.22–24 | NumPy · pandas · Matplotlib · caso integrador: ensayo de bombeo (Cooper–Jacob) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.22_24_ashkan_numpy_pandas_matplotlib/M8_8.22_24_NumPy_pandas_Matplotlib.ipynb) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/soluciones/M8_8.22_24_soluciones.ipynb) |
-| M8_8.25–27 | Final de M8_8.22–24 · funciones: buenas prácticas · scripts · taller: campaña de campo 2026 | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.25_27_ashkan_python_functions/M8_8.25_27_Funciones_y_scripts.ipynb) | tras la clase |
-| M8_8.28–30 | Bases de datos y SQL · estadística descriptiva · calidad de datos · correlación y retardos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.28_30_ashkan_dbs_statistics/M8_8.28_30_Gestion_datos_estadistica_calidad.ipynb) | tras la clase |
+| M8_8.22–24 | NumPy · pandas · Matplotlib | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.22_24_ashkan_numpy_pandas_matplotlib/M8_8.22_24_NumPy_pandas_Matplotlib.ipynb) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/soluciones/M8_8.22_24_soluciones.ipynb) |
+| M8_8.25–27 | Funciones: buenas prácticas · scripts | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/M8_8.25_27_ashkan_python_functions/M8_8.25_27_Funciones_y_scripts.ipynb) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashkanhszd/m8_data_science_module/blob/main/soluciones/M8_8.25_27_soluciones.ipynb) |
 
 Las sesiones siguientes y las soluciones se publican a medida que avanza el curso.
 
@@ -60,7 +59,6 @@ m8_data_science_module/
 ├── M8_8.19_21_ashkan_python_basics/
 ├── M8_8.22_24_ashkan_numpy_pandas_matplotlib/
 ├── M8_8.25_27_ashkan_python_functions/
-├── M8_8.28_30_ashkan_dbs_statistics/
 └── soluciones/                        (se irán añadiendo tras cada clase)
 ```
 
